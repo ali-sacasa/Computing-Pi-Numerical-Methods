@@ -1,0 +1,5 @@
+Se recomienda lo siguiente
+numpy
+matplotlib
+mkdocs
+mkdocs-material
