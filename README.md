@@ -5,7 +5,7 @@ Three ways of computing π, compared by their rate of convergence:
 | Method | Idea | Error |
 |---|---|---|
 | Leibniz series | $\pi = 4\sum_{k\ge0} \frac{(-1)^k}{2k+1}$ | $O(1/n)$: slow, alternating |
-| Trapezoidal rule | $\pi = \int_0^1 \frac{4}{1+x^2}\,dx$ | $O(h^2)$ |
+| Trapezoidal rule | $\pi = \int_0^1 \frac{4}{1+x^2} dx$ | $O(h^2)$ |
 | Gauss–Legendre quadrature | same integral, $n$ optimal nodes | spectral (exponential in $n$) for analytic integrands |
 
 ![Convergence](convergence_plot.png)
