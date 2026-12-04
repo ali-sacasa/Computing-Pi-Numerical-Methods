@@ -20,3 +20,18 @@ mkdocs serve
 ```
 
 *Course project, Computational Physics (FS0432), Universidad de Costa Rica.*
+
+---
+
+## License and citation
+
+© 2026 Sebastián Alí Sacasa Céspedes. **Free for research, teaching and personal use. Commercial use requires a licence.**
+
+| What | Licence |
+|---|---|
+| Source code | [PolyForm Noncommercial 1.0.0](LICENSE) |
+| Documentation (`docs/`), figures and README | [CC BY-NC-ND 4.0](LICENSE-DOCS) |
+
+You may read, run, share and cite this work for any non-commercial purpose, with attribution. Any commercial use needs a separate licence from the author(s), including use inside a company product or service, paid consulting, or redistribution of the written material. See [COMMERCIAL.md](COMMERCIAL.md); enquiries to sebastian.sacasa@ucr.ac.cr.
+
+To cite it, use GitHub's **"Cite this repository"** button, which reads [`CITATION.cff`](CITATION.cff).
